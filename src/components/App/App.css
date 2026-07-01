@@ -1,0 +1,17 @@
+.App{
+    text-align:center;
+    background:linear-gradient(to right,#ffecd2,#fcb69f);
+    min-height:100vh;
+    padding:20px;
+}
+
+.App h1{
+    color:#d62828;
+    font-size:42px;
+    margin-bottom:5px;
+}
+
+.App h3{
+    color:#333;
+    margin-bottom:30px;
+}
